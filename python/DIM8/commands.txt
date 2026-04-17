@@ -1,0 +1,7 @@
+SALIR:salir, fuera, abandonar, terminar
+CAMBIA_VOZ:cambia la voz
+DIMENSION:dimensión, dimension
+NIVEL:nivel, capa, elemento
+AGREGA: agrega, crea, nueva
+QUITA: elimina, quita, saca, borra
+MUESTRA: muestra, lee, selecciona, busca

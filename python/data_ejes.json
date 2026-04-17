@@ -1,0 +1,65 @@
+data_ejes.json
+
+{
+  "SistemaAxial8": {
+    "EjeVertical": {
+      "cluster_superior": {
+        "id": 1,
+        "nombre": "Arriba",
+        "concepto_base": "Expansión / Mayor magnitud / Dominancia",
+        "tipo_dimension": "Cuantitativa"
+      },
+      "cluster_inferior": {
+        "id": 8,
+        "nombre": "Abajo",
+        "concepto_base": "Contracción / Menor magnitud / Carencia",
+        "tipo_dimension": "Cuantitativa"
+      }
+    },
+
+    "EjeLateral": {
+      "cluster_derecha": {
+        "id": 3,
+        "nombre": "Derecha",
+        "concepto_base": "Aprobación / Valoración positiva",
+        "tipo_dimension": "Evaluativa"
+      },
+      "cluster_izquierda": {
+        "id": 5,
+        "nombre": "Izquierda",
+        "concepto_base": "Rechazo / Valoración negativa",
+        "tipo_dimension": "Evaluativa"
+      }
+    },
+
+    "EjeFrontal": {
+      "cluster_adelante": {
+        "id": 2,
+        "nombre": "Adelante",
+        "concepto_base": "Proyección / Futuro / Avance",
+        "tipo_dimension": "Temporal"
+      },
+      "cluster_atras": {
+        "id": 4,
+        "nombre": "Atrás",
+        "concepto_base": "Retrospección / Pasado / Retroceso",
+        "tipo_dimension": "Temporal"
+      }
+    },
+
+    "EjeEspacial": {
+      "cluster_sobre": {
+        "id": 6,
+        "nombre": "Sobre",
+        "concepto_base": "Exterioridad / Manifestación / Superficie",
+        "tipo_dimension": "Ontológica"
+      },
+      "cluster_dentro": {
+        "id": 7,
+        "nombre": "Dentro",
+        "concepto_base": "Interioridad / Estado interno / Profundidad",
+        "tipo_dimension": "Ontológica"
+      }
+    }
+  }
+}

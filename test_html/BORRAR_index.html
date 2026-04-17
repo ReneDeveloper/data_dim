@@ -1,0 +1,41 @@
+<script>
+async function hablar() {
+    const id = document.getElementById("accion").value;
+    const idioma = document.getElementById("idioma").value;
+
+    // Traducción
+    const res = await fetch("/traducir", {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({id, idioma})
+    });
+
+    const data = await res.json();
+    document.getElementById("resultado").innerText = data.texto;
+
+    // Voz
+    const utterance = new SpeechSynthesisUtterance(data.texto);
+    if (idioma === "ja") utterance.lang = "ja-JP";
+    if (idioma === "en") utterance.lang = "en-US";
+    if (idioma === "es") utterance.lang = "es-ES";
+    speechSynthesis.speak(utterance);
+
+    // Buscar frases
+    const resFrases = await fetch("/frases", {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({id})
+    });
+
+    const dataFrases = await resFrases.json();
+
+    const cont = document.getElementById("frases");
+
+    if (!dataFrases.ok) {
+        cont.innerText = dataFrases.mensaje;
+        return;
+    }
+
+    cont.innerHTML = dataFrases.frases.map(f => `<li>${f}</li>`).join("");
+}
+</script>
